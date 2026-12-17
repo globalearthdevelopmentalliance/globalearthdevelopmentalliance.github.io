@@ -1,9 +1,21 @@
-# Global Earth Development Alliance (GEDA) Website
+# Global Earth Development Alliance (GEDA) website
 
-## Publish on GitHub Pages
-1. Upload `index.html`, `styles.css`, `script.js`, and `README.md` to the root of the repository `globalearthdevelopmentalliance.github.io`.
-2. Commit the files to the `main` branch.
-3. In repository Settings → Pages, set Source to **Deploy from a branch**, Branch to **main**, Folder to **/(root)**, then Save.
-4. The public site will be available at https://globalearthdevelopmentalliance.github.io/
+A responsive, accessible static website for GitHub Pages.
 
-The site is a standalone GEDA website and does not use REC branding or files.
+## Publish
+
+Upload the contents of this folder (not the folder itself) to the root of:
+`globalearthdevelopmentalliance/globalearthdevelopmentalliance.github.io`
+
+Keep this structure:
+
+- `index.html`
+- `styles.css`
+- `script.js`
+- `assets/geda-logo.webp`
+- `assets/community-cleanup.webp`
+- `assets/community-event.webp`
+
+In **Settings → Pages**, choose **Deploy from a branch**, branch **main**, folder **/(root)**.
+
+The field photographs and logo are included as supplied; they have not been retouched or AI-generated.
